@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955994467616",
+    "project_id": "lifelineai-c78e2",
+    "storage_bucket": "lifelineai-c78e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955994467616:android:1465536e97884e1a833b45",
+        "android_client_info": {
+          "package_name": "com.example.lifeline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBLXBdjZmn7ZvddsP7GXHisrUJQeLcE8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
